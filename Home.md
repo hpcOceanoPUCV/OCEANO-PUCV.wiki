@@ -1,4 +1,4 @@
-** Proyecto Genómica Poblacional HPC OceanoPUCV**
+#**Proyecto Genómica Poblacional HPC OceanoPUCV**
 
 **1. Descripción**
 
@@ -138,6 +138,8 @@ _squeue -u jose.gallardo_
 **_2.5.4. Ejemplo de comando para copiar directorios_**
 
 Crear el archivo ejecutable con extensión .sh bajo el nombre de copy.sh
+
+_https://github.com/OceanoHPC/OceanoPUCV/blob/main/copy.sh_
 
 - Mandar a la cola
 
