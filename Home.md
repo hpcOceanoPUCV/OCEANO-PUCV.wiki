@@ -1,6 +1,6 @@
-#**Proyecto Genómica Poblacional HPC OceanoPUCV**
+### **Proyecto Genómica Poblacional HPC OceanoPUCV**
 
-**1. Descripción**
+**. Descripción**
 
 Este proyecto busca analizar la estructura poblacional entre poblaciones silvestres y domesticadas de _Salmo salar_. Para cumplir con este objetivo, se emplea el supercomputador Oceano de la Pontificia Universidad Católica de Valparaíso, dentro del que se trabaja con el clúster "OCEANO". En esta sección se realiza una breve descripción sobre el acceso, elementos y comandos comunes para trabajar en el HPC. 
 
@@ -124,14 +124,15 @@ _/home/jose.gallardo/bin/sratoolkit.2.10.9-centos_linux64/bin/prefetch --max-siz
 
 - Si se prefiere trabajar con el job_script se deben seguir los siguientes pasos
 
-Crear el archivo ejecutable con extensión .sh bajo el nombre de sequence.sh, como en el ejemplo adjunto a continuación:
+-Crear el archivo ejecutable con extensión .sh bajo el nombre de sequence.sh, como en el ejemplo adjunto a continuación:
 
+_https://github.com/OceanoHPC/OceanoPUCV/blob/main/sequence.sh_
 
-Mandar a la cola con el comando sbatch:
+- Mandar a la cola con el comando sbatch:
 
 _sbatch sequence.sh_
 
-Revisar el trabajo en cola
+- Revisar el trabajo en cola
 
 _squeue -u jose.gallardo_
 
@@ -145,7 +146,7 @@ _https://github.com/OceanoHPC/OceanoPUCV/blob/main/copy.sh_
 
 _sbatch copy.sh_
 
-Revisar el trabajo en cola
+- Revisar el trabajo en cola
 
 _squeue -u jose.gallardo_
 
