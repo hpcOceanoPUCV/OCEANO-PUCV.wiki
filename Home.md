@@ -51,7 +51,9 @@ LM           up   1-00:00:00      2   idle  computo-lm-[01-02]
 GPU          up   1-00:00:00      1   idle  computo-gpu-01
 
 Si se requiere obtener información específica sobre los nodos o el detalle específico de un nodo, se pueden usar respectivamente los siguientes comandos:
+
 _sinfo --Node –long_
+
 _scontrol show node computo-lm-02_
 
 **2.2. Directorios disponibles para trabajar**
