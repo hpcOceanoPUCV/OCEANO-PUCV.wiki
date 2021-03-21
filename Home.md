@@ -7,6 +7,7 @@ Este proyecto busca analizar la estructura poblacional entre poblaciones silvest
 **1. Claves de acceso**
 
 ssh: jose.gallardo@200.54.220.139 -p 2525
+
 pass: Genetica2020!
 
 **2. Elementos de trabajo en el clúster "OCEANO"**
