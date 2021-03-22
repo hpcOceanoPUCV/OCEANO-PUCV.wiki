@@ -1,16 +1,16 @@
 ### **Descripción**
 
-En esta sección se realiza una breve descripción sobre el acceso, elementos y comandos comunes para trabajar en el HPC. 
+El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El cluster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management)) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
 
-**1. Claves de acceso**
+**Acceso**
+
+El acceso se realiza de forma remota por medio de un canal SSH (Secure Shell) en el que toda la información está cifrada.
 
 ssh: usuario@200.54.220.139 -p 2525
 
-Solicita tu password con el director académico del clúster.
+La cuenta de usuario se solicita al director académico del cluster.
 
-**2. Elementos de trabajo en el clúster "OCEANO"**
-
-**2.1. Particiones y nodos**
+**Particiones y nodos**
 
 Para observar las particiones se trabaja con el comando:
 
@@ -54,19 +54,19 @@ _sinfo --Node –long_
 
 _scontrol show node computo-lm-02_
 
-**2.2. Directorios disponibles para trabajar**
+**Directorios disponibles para cada usuario**
 
-/home/jose.gallardo/ -> Instalación de programas
+/home/usuario/ -> Instalación de programas
 
-/scratch/jose.gallardo/ -> Envio de resultados de análisis
+/scratch/usuario/ -> Envio de resultados de análisis
 
-/work/jose.gallardo/ -> Almacenamiento de datos crudos
+/work/usuario/ -> Almacenamiento de datos crudos
 
-Para revisar el espacio disponible en el directorio se usa por ejemplo el comando **_df -h /home/jose.gallardo/_**
+Para revisar el espacio disponible en el directorio se usa por ejemplo el comando **_df -h /home/usuario/_**
 
-**2.3. Sistema de colas SLURM**
+**Sistema de colas SLURM**
 
-Para la asignacion de recursos (nodos y particiones), donde se realizarán los trabajos, el clúster OCEANO funciona con el administrador de colas de trabajo Slurm (Simple Linux Utility for Resources Management). Para enviar un trabajo a la cola (batch job) se trabaja con un job_script, es decir, un archivo ejecutable (con extensión .sh, por ejemplo, "random.sh") con el que se solicita la asignación de recursos del supercomputador para efectuar una tarea, por ejemplo, una descarga de varias secuencias de una población. A continuación se describen los comandos para la ejecución de trabajos y, en la sección 2.5 de "comandos más usados", se presenta un ejemplo de un job_script para ejecutar la copia de un directorio en otro directorio
+Para enviar un trabajo a la cola (batch job) se trabaja con un job_script, es decir, un archivo ejecutable (con extensión .sh, por ejemplo, "random.sh") con el que se solicita la asignación de recursos del supercomputador para efectuar una tarea, por ejemplo, una descarga de programas o datos desde internet. A continuación se describen algunos ejemplos de comandos para la ejecución de trabajos y, en la sección 2.5 de "comandos más usados", se presenta un ejemplo de un job_script para ejecutar la copia de un directorio en otro directorio.
 
 - Si por ejemplo quiero enviar a la cola un trabajo al que he titulado random.sh, lo puedo hacer con el comando:
   
@@ -74,9 +74,9 @@ _sbatch random.sh_
 
 - Si se desea buscar trabajos que están en cola, trabajo con el comando "squeue -u" más el nombre del usuario, por ejemplo:
 
-_squeue -u jose.gallardo_
+_squeue -u usuario_
 
-- Para revisar el archivo de salida, generado en el momento en el que se envió el trabajo a la cola, se puede trabajar con el comando "cat", más el código del archivo generado, por jemplo:
+- Para revisar el archivo de salida, generado en el momento en el que se envió el trabajo a la cola, se puede trabajar con el comando "cat", más el código del archivo generado, por ejemplo:
 
 _cat 176544.out_
          
@@ -131,7 +131,7 @@ _sbatch sequence.sh_
 
 - Revisar el trabajo en cola
 
-_squeue -u jose.gallardo_
+_squeue -u usuario_
 
 **_2.5.4. Ejemplo de comando para copiar directorios_**
 
@@ -145,7 +145,7 @@ _sbatch copy.sh_
 
 - Revisar el trabajo en cola
 
-_squeue -u jose.gallardo_
+_squeue -u usuario_
 
 
 
