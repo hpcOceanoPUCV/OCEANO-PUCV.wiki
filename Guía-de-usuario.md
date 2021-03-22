@@ -1,8 +1,6 @@
-### **Proyecto Genómica Poblacional HPC OceanoPUCV**
+### **Descripción**
 
-**Descripción**
-
-Este proyecto busca analizar la estructura poblacional entre poblaciones silvestres y domesticadas de _Salmo salar_. Para cumplir con este objetivo, se emplea el supercomputador Oceano de la Pontificia Universidad Católica de Valparaíso, dentro del que se trabaja con el clúster "OCEANO". En esta sección se realiza una breve descripción sobre el acceso, elementos y comandos comunes para trabajar en el HPC. 
+En esta sección se realiza una breve descripción sobre el acceso, elementos y comandos comunes para trabajar en el HPC. 
 
 **1. Claves de acceso**
 
@@ -81,10 +79,6 @@ _squeue -u jose.gallardo_
 - Para revisar el archivo de salida, generado en el momento en el que se envió el trabajo a la cola, se puede trabajar con el comando "cat", más el código del archivo generado, por jemplo:
 
 _cat 176544.out_
-
-**2.4. Avances del Proyecto de poblaciones**
-
-En el directorio **/work/jose.gallardo/**, se han descargado las "secuencias.SRA" de 8 poblaciones de _Salmo salar_,  distribuidas en subdirectorios con el nombre de cada población, de estas, cinco son domesticadas (1_North American, 2_Tasmania_SCIRO, 3_Domesticated_Schotish, 6_Chile, 7_Aquagen) y, tres son silvestres (4_Norway_12, 5_Norway_24, 8_Wild_Norway ). Cabe recalcar que, para las poblaciones silvestres North American y Tasmania SCIRO, se cuenta con el archivo VCF y, la descarga de las otras 6 poblaciones comprende una totalidad de 366 secuencias, todas con Library Layout "paired".
          
 **2.5. Comandos usados y Scripts Sbatch**
 
