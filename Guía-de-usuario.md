@@ -193,7 +193,7 @@ _https://github.com/OceanoHPC/OceanoPUCV/blob/main/Scripts/sequence.sh_
 
 `squeue -u usuario`
 
-**_2.5.4. Ejemplo de comando para copiar directorios_**
+**2.5.4. Ejemplo de comando para copiar directorios**
 
 Crear el archivo ejecutable con extensión .sh bajo el nombre de copy.sh
 
