@@ -1,6 +1,6 @@
 ### **Descripción**
 
-El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El cluster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
+El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El cúster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
 
 **Acceso**
 
@@ -8,15 +8,15 @@ El acceso se realiza de forma remota por medio de un canal SSH (Secure Shell) en
 
 ssh: usuario@200.54.220.139 -p 2525
 
-La cuenta de usuario se solicita al director académico del cluster.
+La cuenta de usuario se solicita al director académico del clúster.
 
-**Particiones y nodos**
+**Información de particiones y nodos disponibles**
 
 Para observar las particiones se trabaja con el comando:
 
-_`scontrol show partition_`
+`scontrol show partition`
 
-A continuación aparecerán las particiones  con su respectiva información, en el clúster Océano se cuenta con 3 particiones
+A continuación aparecerán las particiones  con su respectiva información, en el clúster Océano se cuenta con 3 particiones:
 
 _**- PartitionName=CPU**_
    AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
@@ -38,7 +38,7 @@ _**- PartitionName=GPU**_
      
 En el caso de que se quiera observar un resumen de las particiones disponibles con sus respectivos nodos, se emplea el comando:
 
-_sinfo_
+`sinfo`
 
 De donde se desplegará la siguiente información, dependiendo de la disponibilidad de particiones y nodos.
 
@@ -48,21 +48,61 @@ CPU*         up   1-00:00:00     10   idle  computo-[01,03-11]
 LM           up   1-00:00:00      2   idle  computo-lm-[01-02]
 GPU          up   1-00:00:00      1   idle  computo-gpu-01
 
-Si se requiere obtener información específica sobre los nodos o el detalle específico de un nodo, se pueden usar respectivamente los siguientes comandos:
+Si se requiere obtener información específica sobre los nodos, se puede usar el siguiente comando:
 
-_sinfo --Node –long_
+`sinfo --Node –long`
 
-_scontrol show node computo-lm-02_
+De donde e obtiene la siguiente información
+
+NODELIST        NODES PARTITION STATE
+computo-01          1      CPU* alloc
+computo-02          1      CPU* idle
+computo-03          1      CPU* alloc
+computo-04          1      CPU* idle
+computo-05          1      CPU* idle
+computo-06          1      CPU* idle
+computo-07          1      CPU* idle
+computo-08          1      CPU* idle
+computo-09          1      CPU* idle
+computo-10          1      CPU* idle
+computo-11          1      CPU* idle
+computo-gpu-01      1       GPU idle
+computo-lm-01       1        LM idle
+computo-lm-02       1        LM idle
+
+Si se requiere el detalle específico de un nodo
+
+`scontrol show node computo-lm-02`
+
+De donde se obtiene la siguiente información.
+
+ CPUAlloc=0 CPUTot=40 CPULoad=0.01
+   AvailableFeatures=(null)
+   ActiveFeatures=(null)
+   Gres=(null)
+   NodeAddr=computo-lm-02 NodeHostName=computo-lm-02 Version=18.08
+   OS=Linux 3.10.0-957.el7.x86_64 #1 SMP Thu Nov 8 23:39:32 UTC 2018
+   RealMemory=772240 AllocMem=0 FreeMem=766528 Sockets=2 Boards=1
+   State=IDLE ThreadsPerCore=1 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A
+   Partitions=LM
+   BootTime=2021-03-04T17:40:21 SlurmdStartTime=2021-03-04T17:40:05
+   CfgTRES=cpu=40,mem=772240M,billing=40
+   AllocTRES=
+   CapWatts=n/a
+   CurrentWatts=0 LowestJoules=0 ConsumedJoules=0
+   ExtSensorsJoules=n/s ExtSensorsWatts=0 ExtSensorsTemp=n/s
 
 **Directorios disponibles para cada usuario**
 
-/home/usuario/ -> Instalación de programas
+`/home/usuario/` Para la instalación de programas
 
-/scratch/usuario/ -> Envio de resultados de análisis
+`/scratch/usuario/` Para el nvio de resultados de análisis
 
-/work/usuario/ -> Almacenamiento de datos crudos
+`/work/usuario/` -> Para el almacenamiento de datos crudos
 
-Para revisar el espacio disponible en el directorio se usa por ejemplo el comando **_df -h /home/usuario/_**
+Para revisar el espacio disponible en el directorio se usa el comando 
+
+`df -h /home/usuario/`
 
 **Sistema de colas SLURM**
 
