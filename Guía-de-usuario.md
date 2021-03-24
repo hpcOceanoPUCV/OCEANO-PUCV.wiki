@@ -1,6 +1,6 @@
-### **Descripción**
+# **Descripción**
 
-El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El cúster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
+El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El clúster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
 
 **Acceso**
 
@@ -94,11 +94,11 @@ De donde se obtiene la siguiente información.
 
 **Directorios disponibles para cada usuario**
 
-`/home/usuario/` Para la instalación de programas
+`/home/usuario/`    Para la instalación de programas
 
 `/scratch/usuario/` Para el nvio de resultados de análisis
 
-`/work/usuario/` -> Para el almacenamiento de datos crudos
+`/work/usuario/`    Para el almacenamiento de datos crudos
 
 Para revisar el espacio disponible en el directorio se usa el comando 
 
@@ -163,7 +163,7 @@ _/home/jose.gallardo/bin/sratoolkit.2.10.9-centos_linux64/bin/prefetch --max-siz
 
 -Crear el archivo ejecutable con extensión .sh bajo el nombre de sequence.sh; en el comando del archivo ejecutable se coloca el nombre d eun archivo de texto que se crea previamente con el nombre de las secuencais a descargarse, como en el ejemplo adjunto a continuación:
 
-_https://github.com/OceanoHPC/OceanoPUCV/blob/main/sequence.sh_
+_https://github.com/OceanoHPC/OceanoPUCV/blob/main/Scripts/sequence.sh_
 
 - Mandar a la cola con el comando sbatch:
 
@@ -177,7 +177,7 @@ _squeue -u usuario_
 
 Crear el archivo ejecutable con extensión .sh bajo el nombre de copy.sh
 
-_https://github.com/OceanoHPC/OceanoPUCV/blob/main/copy.sh_
+_https://github.com/OceanoHPC/OceanoPUCV/blob/main/Scripts/sequence.sh_
 
 - Mandar a la cola
 
