@@ -14,7 +14,7 @@ La cuenta de usuario se solicita al director académico del cluster.
 
 Para observar las particiones se trabaja con el comando:
 
-_scontrol show partition_
+_`scontrol show partition_`
 
 A continuación aparecerán las particiones  con su respectiva información, en el clúster Océano se cuenta con 3 particiones
 
