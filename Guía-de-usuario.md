@@ -124,7 +124,7 @@ A continuación se describen algunos ejemplos de comandos sbatch y, en la secci�
 
 `cat 176544.out`
 
-- _2. **Con el comando srun**_: Para trabajar de forma interactiva o con una partición en tiempo real, esta forma de trabajo, se entiende mejor, con el siguiente ejemplo donde se correo un trabajo por 30 minutos en un nodo único:  
+- 2. **Con el comando srun**: Para trabajar de forma interactiva o con una partición en tiempo real, esta forma de trabajo, se entiende mejor, con el siguiente ejemplo donde se correo un trabajo por 30 minutos en un nodo único:  
 
 `srun -p <partition name> -t 0:30:00 -N 1 --pty /bin/bash -l`
 
@@ -138,7 +138,7 @@ Donde
  
 ## **2.5. Comandos más comunes y ejemplos de Scripts Sbatch**
 
-**_2.5.1. Descarga e instalación de Sratoolkit en el directorio home_**
+**2.5.1. Descarga e instalación de Sratoolkit en el directorio home**
 
 - Descarga
 
@@ -153,7 +153,7 @@ Donde
 `~/bin/sratoolkit.2.10-centos_linux64/bin/vdb-config --interactive`
 
 
-**_2.5.2. Descarga y activación de Miniconda_**
+**2.5.2. Descarga y activación de Miniconda**
 
 - Descarga
 
@@ -171,7 +171,7 @@ Donde
 
 `conda --version`
 
-**_2.5.3. Ejemplos de comandos para descarga de secuencias_**
+**2.5.3. Ejemplos de comandos para descarga de secuencias**
 
 Para efectuar las descargas, se puede trabajar directamente en la terminal del directorio work ó, lo más aconsejable es trabajar con un job_script y ejecutar el trabajo en cola. 
 
