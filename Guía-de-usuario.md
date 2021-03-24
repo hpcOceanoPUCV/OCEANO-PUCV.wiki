@@ -127,6 +127,7 @@ A continuación se describen algunos ejemplos de comandos sbatch y, en la secci�
 - _2. **Con el comando srun**_: Para trabajar de forma interactiva o con una partición en tiempo real, esta forma de trabajo, se entiende mejor, con el siguiente ejemplo donde se correo un trabajo por 30 minutos en un nodo único:  
 
 `srun -p <partition name> -t 0:30:00 -N 1 --pty /bin/bash -l`
+
 `srun -p 6248 -t 0:30:00 -N 2 –pty /bin/bash -l`
 
 Donde
