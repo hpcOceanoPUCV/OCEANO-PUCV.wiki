@@ -183,7 +183,7 @@ Si se prefiere trabajar con el job_script se deben seguir los siguientes pasos
 
 -Crear el archivo ejecutable con extensión .sh bajo el nombre de sequence.sh; en el comando del archivo ejecutable se coloca el nombre de un archivo de texto que se crea previamente con el nombre de las secuencais a descargarse, como en el ejemplo adjunto a continuación:
 
-_https://github.com/OceanoHPC/OceanoPUCV/blob/main/Scripts/sequence.sh_
+_https://github.com/OceanoHPC/Genomics/blob/main/Scripts/sequence.sh_
 
 - Mandar a la cola con el comando sbatch:
 
