@@ -197,7 +197,7 @@ _https://github.com/OceanoHPC/Genomics/blob/main/Scripts/sequence.sh_
 
 Crear el archivo ejecutable con extensión .sh bajo el nombre de copy.sh
 
-_https://github.com/OceanoHPC/Genomics/Scripts/sequence.sh_
+_https://github.com/OceanoHPC/Genomics/blob/main/Scripts/copy.sh_
 
 - Mandar a la cola
 
