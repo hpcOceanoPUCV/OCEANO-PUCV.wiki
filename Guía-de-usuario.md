@@ -28,7 +28,7 @@ _**- PartitionName=LM**_
    AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
    AllocNodes=ALL Default=NO QoS=N/A
    DefaultTime=NONE DisableRootJobs=NO ExclusiveUser=NO GraceTime=0 Hidden=NO
-   MaxNodes=UNLIMITED MaxTime=1-00:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMI     
+   MaxNodes=UNLIMITED MaxTime=5-00:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMI     
 
 _**- PartitionName=GPU**_
    AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
@@ -45,7 +45,7 @@ De donde se desplegará la siguiente información, dependiendo de la disponibili
 PARTITION   AVAIL  TIMELIMIT   NODES  STATE  NODELIST
 CPU*         up   1-00:00:00      1   alloc computo-02
 CPU*         up   1-00:00:00     10   idle  computo-[01,03-11]
-LM           up   1-00:00:00      2   idle  computo-lm-[01-02]
+LM           up   5-00:00:00      2   idle  computo-lm-[01-02]
 GPU          up   1-00:00:00      1   idle  computo-gpu-01
 
 Si se requiere obtener información específica sobre los nodos, se puede usar el siguiente comando:
@@ -76,21 +76,21 @@ Si se requiere el detalle específico de un nodo
 
 De donde se obtiene la siguiente información.
 
- CPUAlloc=0 CPUTot=40 CPULoad=0.01
-   AvailableFeatures=(null)
-   ActiveFeatures=(null)
-   Gres=(null)
-   NodeAddr=computo-lm-02 NodeHostName=computo-lm-02 Version=18.08
-   OS=Linux 3.10.0-957.el7.x86_64 #1 SMP Thu Nov 8 23:39:32 UTC 2018
-   RealMemory=772240 AllocMem=0 FreeMem=766528 Sockets=2 Boards=1
-   State=IDLE ThreadsPerCore=1 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A
-   Partitions=LM
-   BootTime=2021-03-04T17:40:21 SlurmdStartTime=2021-03-04T17:40:05
-   CfgTRES=cpu=40,mem=772240M,billing=40
-   AllocTRES=
-   CapWatts=n/a
-   CurrentWatts=0 LowestJoules=0 ConsumedJoules=0
-   ExtSensorsJoules=n/s ExtSensorsWatts=0 ExtSensorsTemp=n/s
+ CPUAlloc=0 CPUTot=40 CPULoad=0.01. 
+   AvailableFeatures=(null). 
+   ActiveFeatures=(null). 
+   Gres=(null). 
+   NodeAddr=computo-lm-02 NodeHostName=computo-lm-02 Version=18.08. 
+   OS=Linux 3.10.0-957.el7.x86_64 #1 SMP Thu Nov 8 23:39:32 UTC 2018. 
+   RealMemory=772240 AllocMem=0 FreeMem=766528 Sockets=2 Boards=1. 
+   State=IDLE ThreadsPerCore=1 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A. 
+   Partitions=LM. 
+   BootTime=2021-03-04T17:40:21 SlurmdStartTime=2021-03-04T17:40:05  
+   CfgTRES=cpu=40,mem=772240M,billing=40. 
+   AllocTRES=. 
+   CapWatts=n/a. 
+   CurrentWatts=0 LowestJoules=0 ConsumedJoules=0. 
+   ExtSensorsJoules=n/s ExtSensorsWatts=0 ExtSensorsTemp=n/s. 
 
 ## **Directorios disponibles para cada usuario**
 
