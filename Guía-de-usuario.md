@@ -1,8 +1,8 @@
-## **Descripción**
+## **1. Descripción**
 
 El clúster Océano de la PUCV fue diseñado y fabricado para la Pontificia Universidad Católica de Valparaíso por la empresa [DELL](https://www.delltechnologies.com/). El clúster funciona con el gestor de colas [SLURM](slurm.schedmd.com) (Simple Linux Utility for Resources Management) uno de los sistemas de administración más populares entre los HPC a nivel global. En esta guía se realiza una breve descripción de los recursos computacionales del HPC Océano así como instrucciones básicas para el acceso y el trabajo en el HPC. 
 
-## **Acceso**
+## **2. Acceso**
 
 El acceso se realiza de forma remota por medio de un canal SSH (Secure Shell) en el que toda la información está cifrada.
 
@@ -10,7 +10,7 @@ ssh: usuario@200.54.220.139 -p 2525
 
 La cuenta de usuario se solicita al director académico del clúster.
 
-## **Información de particiones y nodos**
+## **3. Información de particiones y nodos**
 
 Para observar las particiones se trabaja con el comando:
 
@@ -92,7 +92,7 @@ De donde se obtiene la siguiente información.
    CurrentWatts=0 LowestJoules=0 ConsumedJoules=0. 
    ExtSensorsJoules=n/s ExtSensorsWatts=0 ExtSensorsTemp=n/s. 
 
-## **Directorios disponibles para cada usuario**
+## **4. Directorios disponibles para cada usuario**
 
 `/home/usuario/`    Para la instalación de programas
 
@@ -104,7 +104,7 @@ Adicionalmente, si se desea revisar el espacio disponible en el directorio se us
 
 `df -h /home/usuario/`
 
-## **Sistema de colas SLURM**
+## **5. Sistema de colas SLURM**
 
 Para realizar la ejecución de un trabajo se puede proceder de dos maneras:
 
@@ -136,9 +136,9 @@ Donde
 -N 2: solicitud de uso de dos procesadores
 /bin/bash: directorio donde se encuentran los softwares que queremos ejecutar.
  
-## **2.5. Comandos más comunes y ejemplos de Scripts Sbatch**
+## **6.Comandos más comunes y ejemplos de Scripts Sbatch**
 
-**2.5.1. Descarga e instalación de Sratoolkit en el directorio home**
+**6.1. Descarga e instalación de Sratoolkit en el directorio home**
 
 - Descarga
 
@@ -153,7 +153,7 @@ Donde
 `~/bin/sratoolkit.2.10-centos_linux64/bin/vdb-config --interactive`
 
 
-**2.5.2. Descarga y activación de Miniconda**
+**6.2. Descarga y activación de Miniconda**
 
 - Descarga
 
@@ -171,7 +171,7 @@ Donde
 
 `conda --version`
 
-**2.5.3. Ejemplos de comandos para descarga de secuencias**
+**6.3. Ejemplos de comandos para descarga de secuencias**
 
 Para efectuar las descargas, se puede trabajar directamente en la terminal del directorio work ó, lo más aconsejable es trabajar con un job_script y ejecutar el trabajo en cola. 
 
@@ -193,7 +193,7 @@ _https://github.com/OceanoHPC/Genomics/blob/main/Scripts/sequence.sh_
 
 `squeue -u usuario`
 
-**2.5.4. Ejemplo de comando para copiar directorios**
+**6.4. Ejemplo de comando para copiar directorios**
 
 Crear el archivo ejecutable con extensión .sh bajo el nombre de copy.sh
 
@@ -206,3 +206,34 @@ _https://github.com/OceanoHPC/Genomics/blob/main/Scripts/copy.sh_
 - Revisar el trabajo en cola
 
 `squeue -u usuario`
+
+## **7. Trabajo con softwares externos en el HPC**
+
+Es probable que al instalar softwares externos en el HPC se tenga alguna dificultad en el reconocimiento de los programas debido a las características de los mismos, que en gran parte son adaptadas para Windows. A modo de ejemplo, en esta sección, indicamos como trabajar con el software de desarga libre "R" en su última versión 4.1.2, desde su intalación en linux con línea de comando, hasta la ejecución de scripts con el gestor de colas.
+
+**7.1. Descarga de Rv4.1.2.**
+
+Para realizar la descarga e intalación de R, previamente se debe contar con la instalación de la herramienta conda en el HPC. Tambiés de debe considerar que R se puede instalar en cualquier directorio afín a los trabajos que desee realizar, sin embargo, para efectuar un orden adecuado y comprensible de los procedemientos, en esta sección emplearemos directorios exclusios de trabajo
+
+- Ingresar al HPC con usuario y contraseña asignadas por el administrador del clúster.
+- Al acceder ingresará a su carpeta de usuario en home. Por ejemplo: `/home/maria.rueda/` 
+- Traládese a un directorio de trabajo donde pueda ejecutar scripts: `cd /work/maria.rueda`
+- En el directorio actual, cree una carpeta nueva para sus trabajos: `mkdir gwas_statgengwas`
+- Ingrese al directorio de trabajo: `cd gwas_statgengwas` 
+- En la terminal, constate de que disponga de conda colocando los siguientes comandos para revisar su versión: `conda --version` o el contenido de conda: `conda list` 
+- En el mismo directorio en la terminal, proceda a la instalación de **Rv4.1.2** con el comando: `conda install r-base=4.1.2`. Indispensable, considerar las siguientes **_recomendaciones_**; es necesario mencionar que, en ocasiones los HPC cuentan con versiones anteriores de los softwares y antes de instalar una versión actualizada es necesario desintalar la anterior para evitar conflictos en el funcionamiento de los programas. La desintalación de una versión pasada de R, se puede hacer con el comando: `conda uninstall r-base=3.1.8`. Otra recomendación importante, es que, de presentarse alguna complicación con la instalación directa en la terminal, se puede optar por trabajar en un ambiente de trabajo, usando canales específicos de conda, como por ejemplo, lo indicado en la siguiente página: https://www.biostars.org/p/498049/ 
+
+**7.2. Uso de R en la terminal**
+
+- Una vez instalado R, ya puede trabajar con el programa desde la terminal, únicamente colocando "R".
+- Se desplegará la terminal similar a la consola que maneja en Rstudio, donde puede ejecutar las órdenes de sus trabajos, como se observa en la imagen:
+
+
+
+
+
+ 
+
+
+
+
