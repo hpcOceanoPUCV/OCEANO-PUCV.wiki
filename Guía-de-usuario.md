@@ -228,6 +228,45 @@ Para realizar la descarga e intalación de R, previamente se debe contar con la 
 - Una vez instalado R, ya puede trabajar con el programa desde la terminal, únicamente colocando "R".
 - Se desplegará la terminal similar a la consola que maneja en Rstudio, donde puede ejecutar las órdenes de sus trabajos, como se observa en la imagen:
 
+![Consola R en linux](https://user-images.githubusercontent.com/80792310/157467775-89915cae-5372-43a7-b82b-20cdf151c612.png)
+
+- En la consola puede ejecutar comandos como lo hace normalmente en Rstudio, como la instalación de paquetes y librerías, por ejemplo `install.packages("data.table")` o `library(ggplot2)`. Si desea instalar varios paquetes puede trabajar con `install.packages(c("data.table","ggplot2","jsonlite"))`, aunque como observación, con esta última opción para instalar toda la paquetería necesaria en un solo paso, suele presentarse el error de que no se instaló algún paquete, por lo que es recomendable en un inicio, probar con la instalación individual de paquetes y librerías.
+- Si desea salir de R, coloque en la consola **q()** y conteste con **y**: si desea guardar los cambios de su sesión, **n**: si no desea guardarlos y **c** si desea cancelar. Si guardó los cambios, cuando inicie una nueva sesión de R, aparecerá en la consola, el mensaje de que la sesión anterior fue restaurada y con la tecla de navegación hacia arriba puede observar los comandos que empleó con anterioridad.
+
+- Algunos paquetes de R compatibles con linux requieren una descarga manual con su archivo ejecutable y compatible con linux, para posteriormente poder instalarlo en R. Para esto puede trabajar como sigue:
+
+       **Descarga**
+    
+     _Si desea descargar el software directamente en la terminal: No ingrese a R. ingrese al home del usuario (/home/maria.rueda/) y descargue de la página o repositorio oficial el ejecutable del software deseado (aquí una guía de paquetes disponibles en CRAN: https://cran.r-project.org/web/packages/available_packages_by_name.html ). Linux trabaja bien con archivos ".gz" sin necesidad de descomprimir. En la terminal se puede descargar un ejecutable con `wget + link de descarga` 
+
+
+     _La descarga de un paquete específico para R, también puede realizarce a través de conda, por ejemplo: `conda install -c r Rtools`, desde la terminal en home._
+
+
+     _Si trabaja con una conexión desde Windows a través de un cliente externo como _WinSCP_ o _Filezilla_, puede descargar el archivo ejecutable del programa compatible con linux, en su ordenador y, subirlo por dicho medio al home del usuario (/home/maria.rueda/). 
+
+
+     _Antes de proceder con la instalación, asegúrese de que, dispone dele archivo descargado con `ls` en el home
+    
+      **Instalación**
+
+     Generalmente cada programa cuenta con un manual para instalar los paquetes de R manualmente, sin embargo, aquí se indica una breve descripción de como hacerlo:
+
+
+    _Una vez que cuente con el ejecutable del programa deseado en el home, revise y copie el nombre del paquete a instalar, por ejemplo, "asreml-4.1.0.160-CentOS-7-R4.1.tar.gz".
+     
+
+    _Ingrese al directorio (/work/maria.rueda/), ejecute R, e introduzca el comando `install.packages("/home/maria.rueda/asreml-4.1.0.160-CentOS-7-R4.1.tar.gz", repos = NULL)`, esta instrucción cuenta con el directorio donde se encuentra descargado el programa, el nombre del archivo que copió anteriormente y el argumento repos=NULL. 
+
+     _A continuación, pruebe activar la librería correspondiente al paquete para comprobar que la instalación fue exitosa: `library (asreml)` 
+
+     _Si desea revisar los paquetes instalados en R, puede acceder a la capeta donde se almacenan las librerías de R en el directorio de miniconda: `cd /home/maria.rueda/miniconda3/lib/R/libr` 
+      
+
+
+
+
+
 
 
 
