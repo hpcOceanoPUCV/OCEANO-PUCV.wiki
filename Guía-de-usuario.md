@@ -237,30 +237,28 @@ Para realizar la descarga e intalación de R, previamente se debe contar con la 
 
 **Descarga**
     
-     _Si desea descargar el software directamente en la terminal: No ingrese a R. ingrese al home del usuario (/home/maria.rueda/) y descargue de la página o repositorio oficial el ejecutable del software deseado (aquí una guía de paquetes disponibles en CRAN: https://cran.r-project.org/web/packages/available_packages_by_name.html ). Linux trabaja bien con archivos ".gz" sin necesidad de descomprimir. En la terminal se puede descargar un ejecutable con `wget + link de descarga`_ 
+_Si desea descargar el software directamente en la terminal: No ingrese a R. ingrese al home del usuario (/home/maria.rueda/) y descargue de la página o repositorio oficial el ejecutable del software deseado (aquí una guía de paquetes disponibles en CRAN: https://cran.r-project.org/web/packages/available_packages_by_name.html ). Linux trabaja bien con archivos ".gz" sin necesidad de descomprimir. En la terminal se puede descargar un ejecutable con `wget + link de descarga`_ 
+
+_La descarga de un paquete específico para R, también puede realizarce a través de conda, por ejemplo: `conda install -c r Rtools`, desde la terminal en home._
 
 
-     _La descarga de un paquete específico para R, también puede realizarce a través de conda, por ejemplo: `conda install -c r Rtools`, desde la terminal en home._
+_Si trabaja con una conexión desde Windows a través de un cliente externo como _WinSCP_ o _Filezilla_, puede descargar el archivo ejecutable del programa compatible con linux, en su ordenador y, subirlo por dicho medio al home del usuario (/home/maria.rueda/)._ 
 
 
-     _Si trabaja con una conexión desde Windows a través de un cliente externo como _WinSCP_ o _Filezilla_, puede descargar el archivo ejecutable del programa compatible con linux, en su ordenador y, subirlo por dicho medio al home del usuario (/home/maria.rueda/)._ 
-
-
-     _Antes de proceder con la instalación, asegúrese de que, dispone dele archivo descargado con `ls` en el home_
+_Antes de proceder con la instalación, asegúrese de que, dispone dele archivo descargado con `ls` en el home_
     
 **Instalación**
 
-     Generalmente cada programa cuenta con un manual para instalar los paquetes de R manualmente, sin embargo, aquí se indica una breve descripción de como hacerlo:
+Generalmente cada programa cuenta con un manual para instalar los paquetes de R manualmente, sin embargo, aquí se indica una breve descripción de como hacerlo:
 
 
-    _Una vez que cuente con el ejecutable del programa deseado en el home, revise y copie el nombre del paquete a instalar, por ejemplo, "asreml-4.1.0.160-CentOS-7-R4.1.tar.gz"._
+_Una vez que cuente con el ejecutable del programa deseado en el home, revise y copie el nombre del paquete a instalar, por ejemplo, "asreml-4.1.0.160-CentOS-7-R4.1.tar.gz"._
      
+_Ingrese al directorio (/work/maria.rueda/), ejecute R, e introduzca el comando `install.packages("/home/maria.rueda/asreml-4.1.0.160-CentOS-7-R4.1.tar.gz", repos = NULL)`, esta instrucción cuenta con el directorio donde se encuentra descargado el programa, el nombre del archivo que copió anteriormente y el argumento repos=NULL._ 
 
-    _Ingrese al directorio (/work/maria.rueda/), ejecute R, e introduzca el comando `install.packages("/home/maria.rueda/asreml-4.1.0.160-CentOS-7-R4.1.tar.gz", repos = NULL)`, esta instrucción cuenta con el directorio donde se encuentra descargado el programa, el nombre del archivo que copió anteriormente y el argumento repos=NULL._ 
+_A continuación, pruebe activar la librería correspondiente al paquete para comprobar que la instalación fue exitosa: `library (asreml)`_ 
 
-     _A continuación, pruebe activar la librería correspondiente al paquete para comprobar que la instalación fue exitosa: `library (asreml)`_ 
-
-     _Si desea revisar los paquetes instalados en R, puede acceder a la capeta donde se almacenan las librerías de R en el directorio de miniconda: `cd /home/maria.rueda/miniconda3/lib/R/libr`_
+_Si desea revisar los paquetes instalados en R, puede acceder a la capeta donde se almacenan las librerías de R en el directorio de miniconda: `cd /home/maria.rueda/miniconda3/lib/R/libr`_
 
 **7.3 Ejecución de scripts de R con el gestor de colas**
 
@@ -269,7 +267,7 @@ A continuación se propone un ejemplo de una instrucción simple para ejecutar u
 - Ingrese al directorio de trabajo /work/maria.rueda/gwas_statgengwas/
 - Con un editor de texto como nano, cree un script de R con un nombre y la extensión ".R", así: `nano mat.R`. Dentro del archivo coloque las instrucciones que desea ejecutar para obtener la gráfica, como se indica en la imagen
 
-![creación script R](https://user-images.githubusercontent.com/80792310/157528234-bee5373b-c8f6-4af8-8568-36d53e197f57.png)
+![script mat.R](https://user-images.githubusercontent.com/80792310/157570272-1fd693e5-084f-42bf-859c-c63f1176d740.png)
 
 _Cabe recalcar que el paquete (ggplot2) fue instalado previamente en la terminal en R y por ello únicamente en este script, se activa la librería (ggplot2) y se introduce la orden de la gráfica_
 
