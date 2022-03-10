@@ -274,7 +274,7 @@ _Cabe recalcar que el paquete (ggplot2) fue instalado previamente en la terminal
 - Una vez creado el archivo **"mat.R"**, salga del editor de texto presionando Ctrl + X y guarde los cambios efectuados con el nombre del archivo.
 - En el directorio /work/maria.rueda/gwas_statgengwas/, cree otro archivo con nano, esta vez, con la extensión de archivo ejecutable en cola **".sh"**, y con el nombre, **"r_mat.sh"**, como sigue:
 
-![script para trabajo en cola](https://user-images.githubusercontent.com/80792310/157570899-cf5184d9-2366-458c-a631-dbc5a1f33487.png)
+![script.sh](https://user-images.githubusercontent.com/80792310/157573088-9be918b7-4ee9-4457-a5c1-1dda9885b521.png)
 
 _Como se nota en la imagen, el archivo "r_mat.sh", contiene el texto:_
  
