@@ -279,10 +279,14 @@ _Cabe recalcar que el paquete (ggplot2) fue instalado previamente en la terminal
 _Como se nota en la imagen, el archivo "r_mat.sh", contiene el texto:_
  
 `#!/bin/bash`
+
+
 `#SBATCH --job-name=mat.sh`
+
+
 `Rscript /work/maria.rueda/gwas_statgengwas/mat.R` 
 
-_Donde la última línea indica la instrucción para el envio del archivo a ejecución en cola. Otros argumentos que se pueden usar como argumentos en el archivo ejecutable son, el envio a una partición específica: `#SBATCH --partition=LM`, número de CPUs para una tarea `#SBATCH --cpus-per-task=12`, aviso por email: `#SBATCH --mail-type=END` y `#SBATCH --mail-user=mjose.gallardo@pucv.cl`; entre otros.
+_Donde la última línea indica la instrucción para el envio del archivo a ejecución en cola. Otros argumentos que se pueden usar como argumentos en el archivo ejecutable son, el envio a una partición específica: `#SBATCH --partition=LM`, número de CPUs para una tarea `#SBATCH --cpus-per-task=12`, aviso por email: `#SBATCH --mail-type=END` y `#SBATCH --mail-user=mjose.gallardo@pucv.cl`; entre otros._
 
 - Una vez creado el script de R (**"mat.R"**) y su correspondiente archivo para ejecución(**"r_mat.sh"**), solo queda por enviar el trabajo a la cola. Para ello se emplea el comando descrito anteriormente `sbatch r_mat.sh` y por defecto el gráfico que se ha creado para este ejemplo con ggplot, aparecerá en el directorio donde estamos trabajando y se puede comprobar su  existencia con el comando `ls -l -h /work/maria.rueda/gwas_statgengwas/`. 
 
