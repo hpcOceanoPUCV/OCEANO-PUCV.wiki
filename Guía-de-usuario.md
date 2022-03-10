@@ -272,9 +272,9 @@ A continuación se propone un ejemplo de una instrucción simple para ejecutar u
 _Cabe recalcar que el paquete (ggplot2) fue instalado previamente en la terminal en R y por ello únicamente en este script, se activa la librería (ggplot2) y se introduce la orden de la gráfica_
 
 - Una vez creado el archivo **"mat.R"**, salga del editor de texto presionando Ctrl + X y guarde los cambios efectuados con el nombre del archivo.
-- En el directorio /work/maria.rueda/gwas_statgengwas/, cree otro archivo con nano, esta vez, con la extensión de archivo ejecutable en cola **".sh"**, y con el nombre, **"r_mat.sh"**, como sigue.
+- En el directorio /work/maria.rueda/gwas_statgengwas/, cree otro archivo con nano, esta vez, con la extensión de archivo ejecutable en cola **".sh"**, y con el nombre, **"r_mat.sh"**, como sigue:
 
-![script ejecutable ".sh"](https://user-images.githubusercontent.com/80792310/157531447-0523bd0b-0c5f-4d2a-9f75-461840b6f40d.png)
+![script para trabajo en cola](https://user-images.githubusercontent.com/80792310/157570899-cf5184d9-2366-458c-a631-dbc5a1f33487.png)
 
 _Como se nota en la imagen, el archivo "r_mat.sh", contiene el texto:_
  
@@ -286,7 +286,7 @@ _Donde la última línea indica la instrucción para el envio del archivo a ejec
 
 - Una vez creado el script de R (**"mat.R"**) y su correspondiente archivo para ejecución(**"r_mat.sh"**), solo queda por enviar el trabajo a la cola. Para ello se emplea el comando descrito anteriormente `sbatch r_mat.sh` y por defecto el gráfico que se ha creado para este ejemplo con ggplot, aparecerá en el directorio donde estamos trabajando y se puede comprobar su  existencia con el comando `ls -l -h /work/maria.rueda/gwas_statgengwas/`. 
 
-![imagen](https://user-images.githubusercontent.com/80792310/157533834-ba625d70-a0c5-483b-8c63-6e10e9f54a23.png)
+![listado de documentos en directorio](https://user-images.githubusercontent.com/80792310/157571878-a6661d31-41a4-4bcb-b45c-e82db40cd34c.png)
 
 _Como se nota en la imagen, el archivo ggplot en formato png aparece en la lista de archivos creados, este puede ser exportado con un cliente externo como WinSCP o directamente al escritorio en caso de trabajar con linux._
 
