@@ -1,6 +1,6 @@
 ¡Bienvenidos a la Wiki del HPC Océano de la Pontificia Universidad Católica de Valparaíso!
 
-Nos complace darles la más cordial bienvenida a esta plataforma dedicada al High-Performance Computing (HPC). Aquí encontrarán un espacio para explorar, aprender y crear nuevos conocimientos usando el HPC Océano.
+Nos complace darles la más cordial bienvenida a esta plataforma dedicada al High-Performance Computing (HPC). Aquí encontrarán un espacio para explorar, aprender y crear nuevos conocimientos usando el HPC Océano. Accede a nuestra política de acceso y uso del HPC Océano en este [enlace](https://hpcoceano.files.wordpress.com/2023/05/politica-de-acceso-y-uso-hpc-oceano-1.pdf).
 
 Nuestra Wiki del HPC Océano tiene como objetivo reunir a estudiantes, investigadores y entusiastas de este campo para colaborar en el desarrollo y aplicación de técnicas avanzadas de computación en el estudio de los océanos, pero también en otras disciplinas que requieran del uso de alta capacidad de cómputo. Abordaremos diferentes temas de como trabajar en el HPC tanto para usuarios principiantes como para usuarios más avanzados. 
 
