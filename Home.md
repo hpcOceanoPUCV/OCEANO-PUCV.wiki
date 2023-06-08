@@ -6,7 +6,7 @@ Nuestra Wiki del HPC Océano tiene como objetivo reunir a estudiantes, investiga
 
 Los invitamos a explorar los [recursos disponibles en el HPC Océano](https://hpcoceano.files.wordpress.com/2023/05/anexo-1-recursos-disponibles-hpc-oceano.pdf), y esta Wiki, y a participar activamente en la creación de contenido. Siéntanse libres de realizar aportes, compartir sus investigaciones, plantear preguntas o solicitar ayuda en cualquier aspecto relacionado con el HPC océano.
 
-Nuestra web oficial es [hpcoceano.pucv.cl](https://hpcoceano.wordpress.com/) y nuestro mail de contacto es [oceano@pucv.cl]
+Nuestra web oficial es [hpcoceano.pucv.cl](https://hpcoceano.wordpress.com/) y nuestro mail de contacto es [oceano@pucv.cl](oceano@pucv.cl)
 
 Atte. Dr. José Gallardo Matus  
 Director académico HPC Océano  
