@@ -9,7 +9,10 @@ Los invitamos a explorar el [Hardware y Software disponible en el HPC Océano PU
 Nuestra web oficial es [hpc.pucv.cl](https://hpc.pucv.cl) y nuestro mail de contacto es [oceano@pucv.cl](mailto:oceano@pucv.cl).
 Para cualquier consulta relacionada con el uso de esta Plataforma, no duden en contactarse también con nuestra Unidad de Soporte al anexo 3400, al teléfono fijo +56 32 227 3400, o escribiéndonos a [soporte@pucv.cl](mailto:soporte@pucv.cl).
 
-Atte. Administración Académica y Técnica HPC, HPC Océano PUCV, DSIC, PUCV.
-Pontificia Universidad Católica de Valparaíso  
+Atte. Administración HPC  
+HPC Océano PUCV  
+Dirección de Servicios Informáticos y Comunicaciones (DSIC)  
+Pontificia Universidad Católica de Valparaíso (PUCV)  
+
 
 
