@@ -10,7 +10,7 @@ Comienza con las nuestras guías de usuario:
 * [**1. Guía para principiantes en HPC Océano PUCV.**](https://github.com/hpcOceanoPUCV/OCEANO-PUCV/wiki/1.--Gu%C3%ADa-para-principiantes-en-HPC-Oc%C3%A9ano-PUCV)
 
 Nuestra web oficial es [**hpc.pucv.cl**](https://hpc.pucv.cl) y nuestro mail de contacto general es [**oceano@pucv.cl**](mailto:oceano@pucv.cl).  
-Además, para cualquier consulta técnica con el uso de esta plataforma HPC no duden en contactarse nuestra Unidad de Soporte de la Dirección de Servicios Informáticas y Comunicaciones al anexo 3400, al teléfono fijo +56 32 227 3400, o escribiéndonos a [**soporte@pucv.cl**](mailto:soporte@pucv.cl).
+Además, para cualquier consulta técnica con el uso de esta plataforma HPC no duden en contactarse nuestra Unidad de Soporte de la Dirección de Servicios Informáticas y Comunicaciones al Anexo PUCV 3400, al teléfono fijo +56 32 227 3400, o escribiéndonos a [**soporte@pucv.cl**](mailto:soporte@pucv.cl).
 
 _Atte. Administración HPC_    
 _HPC Océano PUCV_  
