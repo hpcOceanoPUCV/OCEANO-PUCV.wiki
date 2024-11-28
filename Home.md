@@ -1,4 +1,4 @@
-# Bienvenido a las Guías de Usuarios del HPC Océano de la Pontificia Universidad Católica de Valparaíso [PUCV](https://pucv.cl)
+# Bienvenido a las Guías de Usuarios del HPC Océano de la Pontificia Universidad Católica de Valparaíso [(PUCV Chile)](https://pucv.cl)
 
 Nos complace dar la más cordial bienvenida a esta plataforma dedicada al High-Performance Computing (HPC). Aquí encontrarán un espacio para explorar, aprender y crear nuevos conocimientos usando el HPC Océano PUCV.  
   
