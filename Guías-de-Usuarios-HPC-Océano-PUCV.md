@@ -6,7 +6,7 @@ Este espacio en la Nube Github del HPC Océano PUCV tiene como objetivo reunir a
 
 Los invitamos a explorar el [Hardware y Software disponible en el HPC Océano PUCV](https://hpc.pucv.cl/wp-content/uploads/2024/11/Anexo-N%C2%B01-Equipamiento-recursos-y-software-disponible-HPC-Oceano-PUCV_V5_2024.docx.pdf). Siéntanse libres de realizar aportes, compartir sus investigaciones, plantear preguntas o solicitar ayuda en cualquier aspecto relacionado con el HPC Océano PUCV.
 
-Nuestra web oficial es [hpc.pucv.cl](https://hpc.pucv.cl) y nuestro mail de contacto es [oceano@pucv.cl](mailto:oceano@pucv.cl).
+Nuestra web oficial es [hpc.pucv.cl](https://hpc.pucv.cl) y nuestro mail de contacto es [oceano@pucv.cl](mailto:oceano@pucv.cl).  
 Para cualquier consulta relacionada con el uso de esta Plataforma, no duden en contactarse también con nuestra Unidad de Soporte al anexo 3400, al teléfono fijo +56 32 227 3400, o escribiéndonos a [soporte@pucv.cl](mailto:soporte@pucv.cl).
 
 Atte. Administración HPC  
