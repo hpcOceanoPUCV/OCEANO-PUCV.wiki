@@ -6,7 +6,7 @@ Conoce más de nuestra **Política de acceso y uso del HPC Océano PUCV** en el 
 
 Este espacio tiene como objetivo reunir a estudiantes, investigadores y entusiastas de este campo para colaborar en el desarrollo y aplicación de técnicas avanzadas de computación en el estudio de los océanos, pero también en otras disciplinas que requieran del uso de alta capacidad de cómputo. Abordaremos diferentes temas de como trabajar en el HPC, tanto para usuarios principiantes, como para usuarios más avanzados. 
 
-Los invitamos a explorar el **Hardware y Software disponible en el HPC Océano PUCV** a través del [**siguiente link**](https://hpc.pucv.cl/wp-content/uploads/2024/11/Anexo-N%C2%B01-Equipamiento-recursos-y-software-disponible-HPC-Oceano-PUCV_V5_2024.docx.pdf).  
+Los invitamos a explorar el **Hardware y Software disponible en el HPC Océano PUCV** a través del [**siguiente link**](https://hpc.pucv.cl/wp-content/uploads/2025/04/Anexo-N%C2%B01-Equipamiento-recursos-y-software-disponible-HPC-Oceano-PUCV_V6_2024.pdf).  
   
 Siéntanse libres de realizar aportes, compartir sus investigaciones, plantear preguntas o solicitar ayuda en cualquier aspecto relacionado con el HPC Océano PUCV.
 
